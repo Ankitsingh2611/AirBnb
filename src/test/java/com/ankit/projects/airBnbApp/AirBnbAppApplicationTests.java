@@ -1,4 +1,4 @@
-package com.codingshuttle.projects.airBnbApp;
+package com.ankit.projects.airBnbApp;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
