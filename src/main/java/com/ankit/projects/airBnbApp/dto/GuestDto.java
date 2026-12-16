@@ -1,7 +1,7 @@
-package com.codingshuttle.projects.airBnbApp.dto;
+package com.ankit.projects.airBnbApp.dto;
 
-import com.codingshuttle.projects.airBnbApp.entity.User;
-import com.codingshuttle.projects.airBnbApp.entity.enums.Gender;
+import com.ankit.projects.airBnbApp.entity.User;
+import com.ankit.projects.airBnbApp.entity.enums.Gender;
 import lombok.Data;
 
 import java.time.LocalDate;
