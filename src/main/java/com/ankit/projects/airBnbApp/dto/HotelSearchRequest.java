@@ -1,4 +1,4 @@
-package com.codingshuttle.projects.airBnbApp.dto;
+package com.ankit.projects.airBnbApp.dto;
 
 import lombok.Data;
 import org.springframework.cglib.core.Local;
