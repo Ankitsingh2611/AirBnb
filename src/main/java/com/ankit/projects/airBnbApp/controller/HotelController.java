@@ -1,11 +1,11 @@
-package com.codingshuttle.projects.airBnbApp.controller;
+package com.ankit.projects.airBnbApp.controller;
 
-import com.codingshuttle.projects.airBnbApp.dto.BookingDto;
-import com.codingshuttle.projects.airBnbApp.dto.HotelDto;
-import com.codingshuttle.projects.airBnbApp.dto.HotelReportDto;
-import com.codingshuttle.projects.airBnbApp.entity.Hotel;
-import com.codingshuttle.projects.airBnbApp.service.BookingService;
-import com.codingshuttle.projects.airBnbApp.service.HotelService;
+import com.ankit.projects.airBnbApp.dto.BookingDto;
+import com.ankit.projects.airBnbApp.dto.HotelDto;
+import com.ankit.projects.airBnbApp.dto.HotelReportDto;
+import com.ankit.projects.airBnbApp.entity.Hotel;
+import com.ankit.projects.airBnbApp.service.BookingService;
+import com.ankit.projects.airBnbApp.service.HotelService;
 import io.swagger.v3.oas.annotations.Operation;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
