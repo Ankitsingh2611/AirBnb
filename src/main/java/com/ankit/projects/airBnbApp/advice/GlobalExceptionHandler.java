@@ -1,6 +1,6 @@
-package com.codingshuttle.projects.airBnbApp.advice;
+package com.ankit.projects.airBnbApp.advice;
 
-import com.codingshuttle.projects.airBnbApp.exception.ResourceNotFoundException;
+import com.ankit.projects.airBnbApp.exception.ResourceNotFoundException;
 import io.jsonwebtoken.JwtException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
