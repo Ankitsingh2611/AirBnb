@@ -1,4 +1,4 @@
-package com.codingshuttle.projects.airBnbApp.config;
+package com.ankit.projects.airBnbApp.config;
 
 import com.stripe.Stripe;
 import org.springframework.beans.factory.annotation.Value;
