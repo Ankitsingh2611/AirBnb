@@ -1,10 +1,10 @@
-package com.codingshuttle.projects.airBnbApp.controller;
+package com.ankit.projects.airBnbApp.controller;
 
-import com.codingshuttle.projects.airBnbApp.dto.LoginDto;
-import com.codingshuttle.projects.airBnbApp.dto.LoginResponseDto;
-import com.codingshuttle.projects.airBnbApp.dto.SignUpRequestDto;
-import com.codingshuttle.projects.airBnbApp.dto.UserDto;
-import com.codingshuttle.projects.airBnbApp.security.AuthService;
+import com.ankit.projects.airBnbApp.dto.LoginDto;
+import com.ankit.projects.airBnbApp.dto.LoginResponseDto;
+import com.ankit.projects.airBnbApp.dto.SignUpRequestDto;
+import com.ankit.projects.airBnbApp.dto.UserDto;
+import com.ankit.projects.airBnbApp.security.AuthService;
 import io.swagger.v3.oas.annotations.Operation;
 import jakarta.servlet.http.Cookie;
 import jakarta.servlet.http.HttpServletRequest;
