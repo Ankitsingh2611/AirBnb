@@ -1,7 +1,7 @@
-package com.codingshuttle.projects.airBnbApp.controller;
+package com.ankit.projects.airBnbApp.controller;
 
-import com.codingshuttle.projects.airBnbApp.dto.*;
-import com.codingshuttle.projects.airBnbApp.service.BookingService;
+import com.ankit.projects.airBnbApp.dto.*;
+import com.ankit.projects.airBnbApp.service.BookingService;
 import io.swagger.v3.oas.annotations.Operation;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
