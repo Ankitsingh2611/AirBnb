@@ -1,4 +1,4 @@
-package com.codingshuttle.projects.airBnbApp.config;
+package com.ankit.projects.airBnbApp.config;
 
 import org.modelmapper.ModelMapper;
 import org.springframework.context.annotation.Bean;
