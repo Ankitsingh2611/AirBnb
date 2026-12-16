@@ -1,8 +1,8 @@
-package com.codingshuttle.projects.airBnbApp.controller;
+package com.ankit.projects.airBnbApp.controller;
 
-import com.codingshuttle.projects.airBnbApp.dto.InventoryDto;
-import com.codingshuttle.projects.airBnbApp.dto.UpdateInventoryRequestDto;
-import com.codingshuttle.projects.airBnbApp.service.InventoryService;
+import com.ankit.projects.airBnbApp.dto.InventoryDto;
+import com.ankit.projects.airBnbApp.dto.UpdateInventoryRequestDto;
+import com.ankit.projects.airBnbApp.service.InventoryService;
 import io.swagger.v3.oas.annotations.Operation;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
