@@ -1,13 +1,13 @@
-package com.codingshuttle.projects.airBnbApp.controller;
+package com.ankit.projects.airBnbApp.controller;
 
-import com.codingshuttle.projects.airBnbApp.dto.BookingDto;
-import com.codingshuttle.projects.airBnbApp.dto.GuestDto;
-import com.codingshuttle.projects.airBnbApp.dto.ProfileUpdateRequestDto;
-import com.codingshuttle.projects.airBnbApp.dto.UserDto;
-import com.codingshuttle.projects.airBnbApp.entity.User;
-import com.codingshuttle.projects.airBnbApp.service.BookingService;
-import com.codingshuttle.projects.airBnbApp.service.GuestService;
-import com.codingshuttle.projects.airBnbApp.service.UserService;
+import com.ankit.projects.airBnbApp.dto.BookingDto;
+import com.ankit.projects.airBnbApp.dto.GuestDto;
+import com.ankit.projects.airBnbApp.dto.ProfileUpdateRequestDto;
+import com.ankit.projects.airBnbApp.dto.UserDto;
+import com.ankit.projects.airBnbApp.entity.User;
+import com.ankit.projects.airBnbApp.service.BookingService;
+import com.ankit.projects.airBnbApp.service.GuestService;
+import com.ankit.projects.airBnbApp.service.UserService;
 import io.swagger.v3.oas.annotations.Operation;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
