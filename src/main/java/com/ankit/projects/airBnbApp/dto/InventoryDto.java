@@ -1,7 +1,7 @@
-package com.codingshuttle.projects.airBnbApp.dto;
+package com.ankit.projects.airBnbApp.dto;
 
-import com.codingshuttle.projects.airBnbApp.entity.Hotel;
-import com.codingshuttle.projects.airBnbApp.entity.Room;
+import com.ankit.projects.airBnbApp.entity.Hotel;
+import com.ankit.projects.airBnbApp.entity.Room;
 import jakarta.persistence.*;
 import lombok.Data;
 import org.hibernate.annotations.CreationTimestamp;
