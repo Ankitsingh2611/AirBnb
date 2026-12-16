@@ -1,4 +1,4 @@
-package com.codingshuttle.projects.airBnbApp.advice;
+package com.ankit.projects.airBnbApp.advice;
 
 import lombok.Data;
 
