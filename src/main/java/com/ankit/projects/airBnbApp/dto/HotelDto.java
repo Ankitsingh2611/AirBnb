@@ -1,6 +1,6 @@
-package com.codingshuttle.projects.airBnbApp.dto;
+package com.ankit.projects.airBnbApp.dto;
 
-import com.codingshuttle.projects.airBnbApp.entity.HotelContactInfo;
+import com.ankit.projects.airBnbApp.entity.HotelContactInfo;
 import lombok.Data;
 
 @Data
