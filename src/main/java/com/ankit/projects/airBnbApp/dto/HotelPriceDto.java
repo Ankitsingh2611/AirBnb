@@ -1,6 +1,6 @@
-package com.codingshuttle.projects.airBnbApp.dto;
+package com.ankit.projects.airBnbApp.dto;
 
-import com.codingshuttle.projects.airBnbApp.entity.Hotel;
+import com.ankit.projects.airBnbApp.entity.Hotel;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
